@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: vehicle-inventory-booking-api
+    runtime: python
+    buildCommand: "./build.sh"
+    startCommand: "gunicorn vehicle_system.wsgi:application"
